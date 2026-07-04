@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Tharun Krishna 👋
 
-<!--
-**tharunkrishna107-ship-it/tharunkrishna107-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cybersecurity Student  
+💻 Passionate about Technology & Security  
+📈 Digital Marketer  
+🧠 Problem Solver  
+🎵 Music Lover  
 
-Here are some ideas to get you started:
+## Skills
+- Cybersecurity
+- Python
+- Networking
+- Digital Marketing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- 🎨 UI/UX Design
+- 🐍 Python
+- 🔐 Ethical Hacking
